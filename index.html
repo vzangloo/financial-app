@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceFlow - Your Smart Financial Companion</title>
+    <meta name="description" content="Smart budgeting, intelligent investments, and personalized financial insights all in one powerful app.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/src/assets/styles/main.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-line"></i>
+                <span>FinanceFlow</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-btn">Get Started</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Take Control of Your Financial Future</h1>
+                <p>Smart budgeting, intelligent investments, and personalized financial insights all in one powerful app. Join thousands who've transformed their financial lives.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Start Free Trial</button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>50k+</h3>
+                        <p>Active Users</p>
+                    </div>
+                    <div class="stat">
+                        <h3>$2.5M</h3>
+                        <p>Money Saved</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.9/5</h3>
+                        <p>App Rating</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-interface">
+                            <div class="balance-card">
+                                <h4>Total Balance</h4>
+                                <h2>$12,450.32</h2>
+                            </div>
+                            <div class="quick-actions">
+                                <div class="action">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Add</span>
+                                </div>
+                                <div class="action">
+                                    <i class="fas fa-arrow-up"></i>
+                                    <span>Send</span>
+                                </div>
+                                <div class="action">
+                                    <i class="fas fa-chart-pie"></i>
+                                    <span>Invest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose FinanceFlow?</h2>
+                <p>Discover the powerful features that make managing your finances effortless</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Bank-Level Security</h3>
+                    <p>Your financial data is protected with 256-bit encryption and multi-factor authentication</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Insights</h3>
+                    <p>Get personalized recommendations and spending insights powered by advanced machine learning</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Real-Time Sync</h3>
+                    <p>All your accounts synced in real-time across all devices for instant financial updates</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Smart Analytics</h3>
+                    <p>Detailed spending analytics and budgeting tools to help you make informed decisions</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile First</h3>
+                    <p>Designed for mobile with an intuitive interface that works seamlessly on any device</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support to help you with any questions or concerns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features for Modern Finance</h2>
+                <p>Everything you need to manage, grow, and protect your wealth</p>
+            </div>
+            <div class="product-features">
+                <div class="feature">
+                    <div class="feature-content">
+                        <h3>Smart Budgeting</h3>
+                        <p>Create custom budgets that adapt to your spending patterns. Get alerts when you're approaching limits and receive suggestions for optimization.</p>
+                        <ul>
+                            <li>Automatic categorization</li>
+                            <li>Spending alerts</li>
+                            <li>Budget optimization tips</li>
+                            <li>Goal tracking</li>
+                        </ul>
+                        <button class="btn-outline">Learn More</button>
+                    </div>
+                    <div class="feature-image">
+                        <div class="dashboard-mockup">
+                            <div class="chart">
+                                <div class="bar" style="height: 70%"></div>
+                                <div class="bar" style="height: 45%"></div>
+                                <div class="bar" style="height: 85%"></div>
+                                <div class="bar" style="height: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature reverse">
+                    <div class="feature-content">
+                        <h3>Investment Tracking</h3>
+                        <p>Monitor your investment portfolio with real-time market data. Get personalized investment recommendations based on your risk profile.</p>
+                        <ul>
+                            <li>Portfolio analytics</li>
+                            <li>Market insights</li>
+                            <li>Risk assessment</li>
+                            <li>Performance tracking</li>
+                        </ul>
+                        <button class="btn-outline">Learn More</button>
+                    </div>
+                    <div class="feature-image">
+                        <div class="investment-mockup">
+                            <div class="portfolio-chart">
+                                <div class="pie-segment" style="--percentage: 40%"></div>
+                                <div class="pie-segment" style="--percentage: 30%"></div>
+                                <div class="pie-segment" style="--percentage: 20%"></div>
+                                <div class="pie-segment" style="--percentage: 10%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-content">
+                        <h3>Bill Management</h3>
+                        <p>Never miss a payment again. Automatic bill tracking, payment reminders, and one-click payments for all your recurring expenses.</p>
+                        <ul>
+                            <li>Automatic bill detection</li>
+                            <li>Payment reminders</li>
+                            <li>One-click payments</li>
+                            <li>Payment history</li>
+                        </ul>
+                        <button class="btn-outline">Learn More</button>
+                    </div>
+                    <div class="feature-image">
+                        <div class="bills-mockup">
+                            <div class="bill-item">
+                                <span class="bill-name">Electricity</span>
+                                <span class="bill-amount">$120</span>
+                            </div>
+                            <div class="bill-item">
+                                <span class="bill-name">Internet</span>
+                                <span class="bill-amount">$80</span>
+                            </div>
+                            <div class="bill-item">
+                                <span class="bill-name">Insurance</span>
+                                <span class="bill-amount">$200</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Started Section -->
+    <section id="get-started" class="get-started">
+        <div class="container">
+            <div class="get-started-content">
+                <h2>Ready to Transform Your Financial Life?</h2>
+                <p>Join thousands of users who have taken control of their finances with FinanceFlow</p>
+                <div class="pricing-cards">
+                    <div class="pricing-card">
+                        <h3>Free</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul>
+                            <li>Basic budgeting tools</li>
+                            <li>Up to 3 accounts</li>
+                            <li>Monthly reports</li>
+                            <li>Email support</li>
+                        </ul>
+                        <button class="btn-outline">Get Started</button>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">9</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul>
+                            <li>Advanced analytics</li>
+                            <li>Unlimited accounts</li>
+                            <li>Investment tracking</li>
+                            <li>AI insights</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <button class="btn-primary">Start Free Trial</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Business</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul>
+                            <li>Team collaboration</li>
+                            <li>Advanced reporting</li>
+                            <li>API access</li>
+                            <li>Custom integrations</li>
+                            <li>Dedicated support</li>
+                        </ul>
+                        <button class="btn-outline">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about FinanceFlow</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is my financial data secure?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We use bank-level 256-bit encryption to protect your data. We never store your banking credentials, and all connections are secured with multi-factor authentication. Your data is encrypted both in transit and at rest.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does the free trial work?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You get 30 days of free access to all Premium features. No credit card required to start. After the trial, you can continue with the free plan or upgrade to Premium to keep all the advanced features.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Which banks and financial institutions do you support?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We support over 10,000 financial institutions including all major banks, credit unions, and investment platforms. We're constantly adding support for new institutions based on user requests.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I use FinanceFlow on multiple devices?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Your account syncs across all your devices in real-time. Use the web app on your computer, mobile app on your phone, and tablet app - all your data stays perfectly synchronized.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What if I need help or have questions?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer 24/7 customer support through chat, email, and phone. Premium users get priority support with faster response times. We also have extensive documentation and video tutorials.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I cancel my subscription anytime?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your subscription at any time. There are no cancellation fees or long-term contracts. If you cancel, you'll continue to have access to Premium features until the end of your billing period.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-line"></i>
+                        <span>FinanceFlow</span>
+                    </div>
+                    <p>Your smart financial companion for a better tomorrow. Take control of your finances with our powerful tools and insights.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Mobile App</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Status</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Download</h3>
+                    <div class="app-downloads">
+                        <a href="#" class="download-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <span>Download on the</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="download-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FinanceFlow. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/assets/scripts/main.js"></script>
+</body>
+</html>

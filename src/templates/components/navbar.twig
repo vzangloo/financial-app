@@ -1,0 +1,25 @@
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <i class="fas fa-chart-line"></i>
+            <span>{{ site.name|default('FinanceFlow') }}</span>
+        </div>
+        <ul class="nav-menu">
+            {% for item in navigation %}
+                <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+            {% endfor %}
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="nav-btn">{{ cta_text|default('Get Started') }}</button>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>

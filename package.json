@@ -1,0 +1,44 @@
+{
+  "name": "financeflow-landing",
+  "version": "1.0.0",
+  "description": "Modern financial app landing page built with ViteJS and TwigJS",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 3000"
+  },
+  "keywords": [
+    "vite",
+    "twig",
+    "landing-page",
+    "finance",
+    "modern",
+    "responsive"
+  ],
+  "author": "Kilo Code",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^3.2.7",
+    "vite-plugin-twig": "^2.1.1",
+    "vite-plugin-minify": "^1.5.2",
+    "vite-plugin-imagemin": "^0.6.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "imagemin-gifsicle": "^7.0.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^9.0.2",
+    "imagemin-svgo": "^10.0.1",
+    "imagemin-webp": "^7.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "cssnano": "^6.0.0",
+    "terser": "^5.24.0"
+  },
+  "dependencies": {
+    "twig": "^1.16.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

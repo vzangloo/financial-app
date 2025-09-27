@@ -1,0 +1,51 @@
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-chart-line"></i>
+                    <span>{{ site.name|default('FinanceFlow') }}</span>
+                </div>
+                <p>{{ footer.description|default('Your smart financial companion for a better tomorrow. Take control of your finances with our powerful tools and insights.') }}</p>
+                <div class="social-links">
+                    {% for social in footer.social_links %}
+                        <a href="{{ social.url }}"><i class="{{ social.icon }}"></i></a>
+                    {% endfor %}
+                </div>
+            </div>
+            {% for section in footer.sections %}
+                <div class="footer-section">
+                    <h3>{{ section.title }}</h3>
+                    <ul>
+                        {% for link in section.links %}
+                            <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            {% endfor %}
+            <div class="footer-section">
+                <h3>{{ footer.download_section.title|default('Download') }}</h3>
+                <div class="app-downloads">
+                    {% for app in footer.download_section.apps %}
+                        <a href="{{ app.url }}" class="download-btn">
+                            <i class="{{ app.icon }}"></i>
+                            <div>
+                                <span>{{ app.text }}</span>
+                                <strong>{{ app.store }}</strong>
+                            </div>
+                        </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>{{ footer.copyright|default('© 2024 FinanceFlow. All rights reserved.') }}</p>
+            <div class="footer-links">
+                {% for link in footer.legal_links %}
+                    <a href="{{ link.url }}">{{ link.title }}</a>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</footer>

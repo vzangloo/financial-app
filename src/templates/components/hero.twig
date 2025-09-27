@@ -1,0 +1,44 @@
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>{{ hero.title|default('Take Control of Your Financial Future') }}</h1>
+            <p>{{ hero.description|default('Smart budgeting, intelligent investments, and personalized financial insights all in one powerful app. Join thousands who\'ve transformed their financial lives.') }}</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">{{ hero.primary_cta|default('Start Free Trial') }}</button>
+                <button class="btn-secondary">
+                    <i class="fas fa-play"></i>
+                    {{ hero.secondary_cta|default('Watch Demo') }}
+                </button>
+            </div>
+            <div class="hero-stats">
+                {% for stat in hero.stats %}
+                    <div class="stat">
+                        <h3>{{ stat.value }}</h3>
+                        <p>{{ stat.label }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="phone-mockup">
+                <div class="phone-screen">
+                    <div class="app-interface">
+                        <div class="balance-card">
+                            <h4>{{ mockup.balance_label|default('Total Balance') }}</h4>
+                            <h2>{{ mockup.balance_amount|default('$12,450.32') }}</h2>
+                        </div>
+                        <div class="quick-actions">
+                            {% for action in mockup.actions %}
+                                <div class="action">
+                                    <i class="{{ action.icon }}"></i>
+                                    <span>{{ action.label }}</span>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

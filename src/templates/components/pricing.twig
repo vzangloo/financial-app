@@ -1,0 +1,32 @@
+<!-- Get Started Section -->
+<section id="get-started" class="get-started">
+    <div class="container">
+        <div class="get-started-content">
+            <h2>{{ pricing.title|default('Ready to Transform Your Financial Life?') }}</h2>
+            <p>{{ pricing.description|default('Join thousands of users who have taken control of their finances with FinanceFlow') }}</p>
+            <div class="pricing-cards">
+                {% for plan in pricing.plans %}
+                    <div class="pricing-card {{ plan.featured ? 'featured' : '' }}">
+                        {% if plan.featured %}
+                            <div class="popular-badge">{{ plan.badge|default('Most Popular') }}</div>
+                        {% endif %}
+                        <h3>{{ plan.name }}</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">{{ plan.price }}</span>
+                            <span class="period">/{{ plan.period|default('month') }}</span>
+                        </div>
+                        <ul>
+                            {% for feature in plan.features %}
+                                <li>{{ feature }}</li>
+                            {% endfor %}
+                        </ul>
+                        <button class="{{ plan.featured ? 'btn-primary' : 'btn-outline' }}">
+                            {{ plan.cta }}
+                        </button>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>

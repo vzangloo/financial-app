@@ -1,0 +1,53 @@
+<!-- Product Section -->
+<section id="product" class="product">
+    <div class="container">
+        <div class="section-header">
+            <h2>{{ product.title|default('Powerful Features for Modern Finance') }}</h2>
+            <p>{{ product.description|default('Everything you need to manage, grow, and protect your wealth') }}</p>
+        </div>
+        <div class="product-features">
+            {% for feature in product.features %}
+                <div class="feature {{ feature.reverse ? 'reverse' : '' }}">
+                    <div class="feature-content">
+                        <h3>{{ feature.title }}</h3>
+                        <p>{{ feature.description }}</p>
+                        <ul>
+                            {% for item in feature.features %}
+                                <li>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                        <button class="btn-outline">{{ feature.cta|default('Learn More') }}</button>
+                    </div>
+                    <div class="feature-image">
+                        {% if feature.type == 'chart' %}
+                            <div class="dashboard-mockup">
+                                <div class="chart">
+                                    {% for bar in feature.chart_data %}
+                                        <div class="bar" style="height: {{ bar }}%"></div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% elseif feature.type == 'investment' %}
+                            <div class="investment-mockup">
+                                <div class="portfolio-chart">
+                                    {% for segment in feature.pie_data %}
+                                        <div class="pie-segment" style="--percentage: {{ segment }}%"></div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% elseif feature.type == 'bills' %}
+                            <div class="bills-mockup">
+                                {% for bill in feature.bills_data %}
+                                    <div class="bill-item">
+                                        <span class="bill-name">{{ bill.name }}</span>
+                                        <span class="bill-amount">${{ bill.amount }}</span>
+                                    </div>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>

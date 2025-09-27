@@ -1,0 +1,20 @@
+{% extends '@layouts/base.twig' %}
+
+{% set page_title = 'FinanceFlow - Your Smart Financial Companion' %}
+{% set page_description = 'Smart budgeting, intelligent investments, and personalized financial insights all in one powerful app.' %}
+
+{% block head %}
+    <link rel="stylesheet" href="/src/assets/styles/main.css">
+{% endblock %}
+
+{% block content %}
+    {% include '@components/hero.twig' %}
+    {% include '@components/benefits.twig' %}
+    {% include '@components/product.twig' %}
+    {% include '@components/pricing.twig' %}
+    {% include '@components/faq.twig' %}
+{% endblock %}
+
+{% block scripts %}
+    <script type="module" src="/src/assets/scripts/main.js"></script>
+{% endblock %}

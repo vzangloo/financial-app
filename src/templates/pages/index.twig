@@ -1,0 +1,17 @@
+{% extends '@layouts/base.twig' %}
+
+{% block head %}
+    <link rel="stylesheet" href="/src/assets/styles/main.css">
+{% endblock %}
+
+{% block content %}
+    {% include '@components/hero.twig' %}
+    {% include '@components/benefits.twig' %}
+    {% include '@components/product.twig' %}
+    {% include '@components/pricing.twig' %}
+    {% include '@components/faq.twig' %}
+{% endblock %}
+
+{% block scripts %}
+    <script type="module" src="/src/assets/scripts/main.js"></script>
+{% endblock %}
